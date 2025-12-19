@@ -1,0 +1,11 @@
+﻿services:
+  
+  db: 
+    image: postgres:latest
+    restart: always
+    environment:
+      - POSTGRES_USER=rjb
+      - POSTGRES_PASSWORD=obviouslythiswouldbesecret
+      - POSTGRES_DB=fluentie
+    ports:
+      - '5432:5432'
